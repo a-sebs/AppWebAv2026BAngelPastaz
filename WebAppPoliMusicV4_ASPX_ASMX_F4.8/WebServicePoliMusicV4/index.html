@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <title>WebServicePoliMusicV4 - Servicios SOAP</title>
+    <style>
+        body { font-family: Segoe UI, Arial, sans-serif; margin: 40px; color: #222; }
+        h1 { font-size: 1.5rem; }
+        li { margin: 8px 0; }
+        a { color: #0b5cad; }
+        code { color: #666; }
+    </style>
+</head>
+<body>
+    <h1>PoliMusic V4 &mdash; Servicios Web SOAP (ASMX)</h1>
+    <p>Cada servicio expone operaciones CRUD sobre una tabla de <code>BDD_PoliMusic</code>. Agregue <code>?wsdl</code> a la URL para ver su definici&oacute;n WSDL.</p>
+    <ul>
+        <li><a href="WebServiceCatalog.asmx">WebServiceCatalog.asmx</a> <code>TBL_CATALOG</code></li>
+        <li><a href="WebServiceUser.asmx">WebServiceUser.asmx</a> <code>TBL_USER</code></li>
+        <li><a href="WebServiceSong.asmx">WebServiceSong.asmx</a> <code>TBL_SONG</code></li>
+        <li><a href="WebServicePlaylist.asmx">WebServicePlaylist.asmx</a> <code>TBL_PLAYLIST, TBL_PLAYLIST_SONG</code></li>
+        <li><a href="WebServiceArtist.asmx">WebServiceArtist.asmx</a> <code>TBL_ARTIST, TBL_PLAYER</code></li>
+        <li><a href="WebServiceAlbum.asmx">WebServiceAlbum.asmx</a> <code>TBL_ALBUM, TBL_TRACKLIST</code></li>
+    </ul>
+</body>
+</html>
