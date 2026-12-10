@@ -12,4 +12,5 @@
     <Project Path="WebAppPoliMusicV4_ASPX_ASMX_F4.8/WebAppPoliMusicV4/WebAppPoliMusicV4.csproj" Id="9c4e2b71-5a3d-4f86-b0e2-7d1a6c3f5e48" />
     <Project Path="WebAppPoliMusicV4_ASPX_ASMX_F4.8/WebServicePoliMusicV4/WebServicePoliMusicV4.csproj" Id="3f1d6c2a-8b47-4e0f-9a51-6c2e7d9b4a10" />
   </Folder>
+  <Project Path="WebAppPoliMusicV4_ASPX_ASMX_F4.8/WebApiPoliMusicRestXMLV4/WebApiPoliMusicRestXMLV4.csproj" Id="aa199557-41a7-4f90-8fb6-c7720912cefb" />
 </Solution>

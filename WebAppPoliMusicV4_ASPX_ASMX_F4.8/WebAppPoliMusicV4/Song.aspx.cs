@@ -1,5 +1,12 @@
 using System;
+using System.Collections.Generic;
+using System.Configuration;
 using System.Data;
+using System.Net.Http;
+using System.Threading.Tasks;
+using System.Web.UI;
+using Newtonsoft.Json;
+using WebAppPoliMusicV4.Models;
 
 namespace WebAppPoliMusicV4
 {
@@ -9,6 +16,9 @@ namespace WebAppPoliMusicV4
         {
             if (!IsPostBack)
             {
+                // Llamada al servicio REST + XML (asíncrona, se completa antes de renderizar la página)
+                RegisterAsyncTask(new PageAsyncTask(LoadSongsRestXml));
+
                 try
                 {
                     BindData();
@@ -17,6 +27,28 @@ namespace WebAppPoliMusicV4
                 catch (Exception ex)
                 {
                     lblMessage.Text = ServiceMessage.From(ex);
+                }
+            }
+        }
+
+        /// <summary>Consume la WebAPI REST (GET api/song) y llena el grid gridViewSongRestXml.</summary>
+        private async Task LoadSongsRestXml()
+        {
+            string apiSongUrl = ConfigurationManager.AppSettings["ApiSongUrl"].ToString();
+            using (HttpClient client = new HttpClient())
+            {
+                try
+                {
+                    HttpResponseMessage response = await client.GetAsync(apiSongUrl);
+                    response.EnsureSuccessStatusCode();
+                    string json = await response.Content.ReadAsStringAsync();
+                    var songs = JsonConvert.DeserializeObject<List<SongModel>>(json);
+                    gridViewSongRestXml.DataSource = songs;
+                    gridViewSongRestXml.DataBind();
+                }
+                catch (Exception ex)
+                {
+                    lblMessageRest.Text = "No se pudo contactar la WebAPI REST (" + apiSongUrl + "): " + ex.Message;
                 }
             }
         }

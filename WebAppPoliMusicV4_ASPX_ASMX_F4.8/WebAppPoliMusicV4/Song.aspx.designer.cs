@@ -23,6 +23,16 @@ namespace WebAppPoliMusicV4
         protected global::System.Web.UI.WebControls.Label lblMessage;
 
         /// <summary>
+        /// Control lblMessageRest.
+        /// </summary>
+        protected global::System.Web.UI.WebControls.Label lblMessageRest;
+
+        /// <summary>
+        /// Control gridViewSongRestXml.
+        /// </summary>
+        protected global::System.Web.UI.WebControls.GridView gridViewSongRestXml;
+
+        /// <summary>
         /// Control gridViewSong.
         /// </summary>
         /// <remarks>
