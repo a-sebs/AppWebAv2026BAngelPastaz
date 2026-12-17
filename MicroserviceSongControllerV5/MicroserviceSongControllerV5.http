@@ -1,0 +1,32 @@
+@MicroserviceSongControllerV5_HostAddress = http://localhost:5218
+
+### READ - todas las canciones
+GET {{MicroserviceSongControllerV5_HostAddress}}/api/songs
+Accept: application/json
+
+### READ - por id
+GET {{MicroserviceSongControllerV5_HostAddress}}/api/songs/1
+Accept: application/json
+
+### CREATE
+POST {{MicroserviceSongControllerV5_HostAddress}}/api/songs
+Content-Type: application/json
+
+{
+  "songName": "Nueva Cancion",
+  "songPath": "../songFiles/nueva.mp3",
+  "plays": 0
+}
+
+### UPDATE
+PUT {{MicroserviceSongControllerV5_HostAddress}}/api/songs/7
+Content-Type: application/json
+
+{
+  "songName": "Cancion Editada",
+  "songPath": "../songFiles/editada.mp3",
+  "plays": 10
+}
+
+### DELETE
+DELETE {{MicroserviceSongControllerV5_HostAddress}}/api/songs/7

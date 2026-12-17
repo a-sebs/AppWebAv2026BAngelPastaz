@@ -1,4 +1,8 @@
 <Solution>
+  <Folder Name="/Microservices_V5_NET/">
+    <Project Path="MicroserviceSongControllerV5/MicroserviceSongControllerV5.csproj" />
+    <Project Path="MicroserviceSongV5/MicroserviceSongV5.csproj" />
+  </Folder>
   <Folder Name="/WebAppPoliMusicV2_ASPX_F2.0/">
     <Project Path="WebAppPoliMusicV2/WebAppPoliMusicV2.csproj" Id="a28bc486-1417-40f5-910d-4dfb7a37a2cb" />
   </Folder>
